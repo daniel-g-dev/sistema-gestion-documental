@@ -22,4 +22,4 @@ Desarrollo completo del sistema como proyecto académico, incluyendo lógica bac
 Aplicar conocimientos de desarrollo web y sistemas de información en un caso práctico real.
 
 ## Autor
-Daniel Leandro Gutiérrez González - Ingeniería de Sistemas
+Daniel Leandro Gutiérrez González - Ingeniero de Sistemas
